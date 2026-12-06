@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "vdd",
+  "displayName": "VDD: Verity-Driven Development",
+  "version": "0.1.0",
+  "description": "Skill, command, verifier agent, and Stop-gate hook implementing a verity-driven development workflow.",
+  "author": {
+    "name": "Sai Prasad Pranav Nadimpalli",
+    "url": "https://github.com/sp-not-np"
+  },
+  "homepage": "https://github.com/sp-not-np/vdd",
+  "repository": "https://github.com/sp-not-np/vdd",
+  "license": "Apache-2.0",
+  "keywords": ["vdd", "verification", "sdlc", "swe-bench", "workflow"]
+}

@@ -1,0 +1,16 @@
+{
+  "description": "VDD Stop gate: while a VDD task is active, block finishing until .vdd/evidence.md ends with a passing verdict",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/vdd-stop-gate.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
