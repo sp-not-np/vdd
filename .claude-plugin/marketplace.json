@@ -1,5 +1,5 @@
 {
-  "name": "sp-vdd",
+  "name": "placeholder",
   "description": "placeholder",
   "owner": {
     "name": "Sai Prasad Pranav Nadimpalli",
@@ -9,11 +9,6 @@
     {
       "name": "vdd",
       "source": "./plugins/vdd",
-      "description": "placeholder"
-    },
-    {
-      "name": "tdd-baseline",
-      "source": "./plugins/tdd-baseline",
       "description": "placeholder"
     }
   ]

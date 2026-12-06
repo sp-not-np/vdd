@@ -10,4 +10,3 @@ jobs:
           node-version: 22
       - run: npx -y @anthropic-ai/claude-code plugin validate --strict .
       - run: npx -y @anthropic-ai/claude-code plugin validate --strict ./plugins/vdd
-      - run: npx -y @anthropic-ai/claude-code plugin validate --strict ./plugins/tdd-baseline
