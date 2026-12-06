@@ -1,6 +1,6 @@
 {
   "name": "sp-vdd",
-  "description": "VDD (Verity-Driven Development) and a TDD baseline as Claude Code plugins, for comparing workflows across frontier models on SDLC/SWE benchmark tasks.",
+  "description": "placeholder",
   "owner": {
     "name": "Sai Prasad Pranav Nadimpalli",
     "url": "https://github.com/sp-not-np"
@@ -9,16 +9,12 @@
     {
       "name": "vdd",
       "source": "./plugins/vdd",
-      "description": "Verity-Driven Development: verifiable acceptance criteria, an independent verifier subagent, and a Stop gate that requires recorded evidence before finishing.",
-      "category": "development",
-      "tags": ["vdd", "verification", "workflow", "benchmark"]
+      "description": "placeholder"
     },
     {
       "name": "tdd-baseline",
       "source": "./plugins/tdd-baseline",
-      "description": "Classic red-green-refactor TDD workflow, used as the baseline arm for VDD comparisons.",
-      "category": "development",
-      "tags": ["tdd", "testing", "workflow", "baseline"]
+      "description": "placeholder"
     }
   ]
 }
