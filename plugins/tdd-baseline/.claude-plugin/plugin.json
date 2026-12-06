@@ -1,15 +1,13 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "tdd-baseline",
-  "displayName": "TDD Baseline",
   "version": "0.1.0",
-  "description": "Red-green-refactor TDD workflow skill used as the control arm in VDD vs TDD comparisons.",
+  "description": "placeholder",
   "author": {
     "name": "Sai Prasad Pranav Nadimpalli",
     "url": "https://github.com/sp-not-np"
   },
   "homepage": "https://github.com/sp-not-np/vdd",
   "repository": "https://github.com/sp-not-np/vdd",
-  "license": "Apache-2.0",
-  "keywords": ["tdd", "testing", "baseline", "swe-bench"]
+  "license": "Apache-2.0"
 }
